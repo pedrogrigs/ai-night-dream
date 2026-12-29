@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:43:39.347717+00:00",
+  "updated_at": "2026-12-29T02:46:25.475625+00:00",
   "count": 32,
   "items": [
     {
@@ -34,23 +34,23 @@
     },
     {
       "lens": "Bom pesquisar",
-      "source": "OpenAI",
-      "title": "Uma atualização sobre a abordagem da OpenAI para casos de segurança",
-      "original_title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI usa casos de segurança para decidir quando iniciar ou pausar uma corrida de treinamento. Explicamos como as equipes avaliam o alinhamento, a contenção e o…",
-      "published": "2026-12-22T12:00:00+00:00",
+      "source": "Google DeepMind",
+      "title": "Proteções de criptoanálise dedicadas para Gemini",
+      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "published": "2026-12-27T14:50:31+00:00",
       "metric": "",
-      "url": "https://openai.com/index/openai-safety-cases-update"
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "lens": "Oportunidade",
-      "source": "OpenAI",
-      "title": "Apresentando o OpenAI Voyager",
-      "original_title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager é um novo programa que dá às empresas e pesquisadores acesso aos próximos grandes avanços em capacidades de IA para resolver problemas de longa data e…",
-      "published": "2026-12-21T14:00:00+00:00",
+      "source": "Google DeepMind",
+      "title": "Trazendo supervisão de segurança em tempo real para agentes de IA",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "summary": "Uma avaliação inicial do agente de supervisão de segurança integrado do Google DeepMind.",
+      "published": "2026-12-22T14:02:46+00:00",
       "metric": "",
-      "url": "https://openai.com/index/voyager"
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
       "lens": "Projeto real",
@@ -75,22 +75,22 @@
     {
       "lens": "Bom pesquisar",
       "source": "OpenAI",
-      "title": "Apresentando modelos cibernéticos e cibercríticos GPT‑6.2 no Daybreak",
-      "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Conheça o GPT-6.2 Cyber, o mais novo modelo de segurança cibernética da OpenAI para pesquisa de vulnerabilidades e engenharia reversa binária, com acesso antecipado por…",
-      "published": "2026-12-21T00:00:00+00:00",
+      "title": "Uma atualização sobre a abordagem da OpenAI para casos de segurança",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI usa casos de segurança para decidir quando iniciar ou pausar uma corrida de treinamento. Explicamos como as equipes avaliam o alinhamento, a contenção e o…",
+      "published": "2026-12-22T12:00:00+00:00",
       "metric": "",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "url": "https://openai.com/index/openai-safety-cases-update"
     },
     {
       "lens": "Oportunidade",
-      "source": "Anthropic",
-      "title": "Apresentando Claude Opus 5.6 e Claude Sonnet 5.6",
-      "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Modelos mais inteligentes para codificação, análise e trabalho visual. Claude Opus 5.6 traz nova profundidade para codificação complexa, trabalho de conhecimento e…",
-      "published": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAI",
+      "title": "Apresentando o OpenAI Voyager",
+      "original_title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager é um novo programa que dá às empresas e pesquisadores acesso aos próximos grandes avanços em capacidades de IA para resolver problemas de longa data e…",
+      "published": "2026-12-21T14:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "url": "https://openai.com/index/voyager"
     },
     {
       "lens": "Projeto real",
@@ -114,23 +114,23 @@
     },
     {
       "lens": "Bom pesquisar",
-      "source": "Anthropic",
-      "title": "Atualizando a constituição de Claude",
-      "original_title": "Updating Claude’s constitution",
-      "summary": "Atualizamos a constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude.",
+      "source": "OpenAI",
+      "title": "Apresentando modelos cibernéticos e cibercríticos GPT‑6.2 no Daybreak",
+      "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Conheça o GPT-6.2 Cyber, o mais novo modelo de segurança cibernética da OpenAI para pesquisa de vulnerabilidades e engenharia reversa binária, com acesso antecipado por…",
       "published": "2026-12-21T00:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "lens": "Oportunidade",
-      "source": "OpenAI",
-      "title": "Mantendo-se atualizado: medindo a supervisão humana da pesquisa de IA mediada por agentes",
-      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI mede a supervisão humana na pesquisa de IA, rastreando as decisões que o Codex toma ao projetar experimentos e com que frequência os pesquisadores podem…",
-      "published": "2026-12-18T11:30:00+00:00",
+      "source": "Anthropic",
+      "title": "Apresentando Claude Opus 5.6 e Claude Sonnet 5.6",
+      "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Modelos mais inteligentes para codificação, análise e trabalho visual. Claude Opus 5.6 traz uma nova profundidade para codificação complexa, trabalho de conhecimento e…",
+      "published": "2026-12-21T00:00:00+00:00",
       "metric": "",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
       "lens": "Projeto real",
@@ -155,22 +155,22 @@
     {
       "lens": "Bom pesquisar",
       "source": "Anthropic",
-      "title": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
-      "original_title": "Piloting a speed limit on AI self-improvement",
-      "summary": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades por 14 dias.",
+      "title": "Atualizando a constituição de Claude",
+      "original_title": "Updating Claude’s constitution",
+      "summary": "Atualizamos a constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude.",
       "published": "2026-12-21T00:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
     },
     {
       "lens": "Oportunidade",
-      "source": "Anthropic",
-      "title": "Apresentando as Conjecturas de Claude",
-      "original_title": "Introducing Claude Conjectures",
-      "summary": "Nossos cientistas têm trabalhado com Claude para pesquisar dados científicos públicos em busca de padrões dignos de nota. Isso produziu dezenas de milhares de…",
-      "published": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI",
+      "title": "Mantendo-se atualizado: medindo a supervisão humana da pesquisa de IA mediada por agentes",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI mede a supervisão humana na pesquisa de IA, rastreando as decisões que o Codex toma ao projetar experimentos e com que frequência os pesquisadores podem…",
+      "published": "2026-12-18T11:30:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/conjectures"
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
       "lens": "Projeto real",
@@ -191,6 +191,46 @@
       "published": "2026-12-18T00:00:00+00:00",
       "metric": "",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "lens": "Bom pesquisar",
+      "source": "Anthropic",
+      "title": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
+      "original_title": "Piloting a speed limit on AI self-improvement",
+      "summary": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades por 14 dias.",
+      "published": "2026-12-21T00:00:00+00:00",
+      "metric": "",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "lens": "Oportunidade",
+      "source": "Anthropic",
+      "title": "Apresentando as Conjecturas de Claude",
+      "original_title": "Introducing Claude Conjectures",
+      "summary": "Nossos cientistas têm trabalhado com Claude para pesquisar dados científicos públicos em busca de padrões dignos de nota. Isso produziu dezenas de milhares de…",
+      "published": "2026-12-17T00:00:00+00:00",
+      "metric": "",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "lens": "Projeto real",
+      "source": "GitHub",
+      "title": "wrong-nebula/sculta",
+      "original_title": "",
+      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
+      "published": "2026-12-28T18:32:57+00:00",
+      "metric": "41.3 mil estrelas · Rust",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "lens": "Bom saber",
+      "source": "Google DeepMind",
+      "title": "Expandindo a fronteira das conversas naturais com Gemini Live 1 e Gemini Live Duplex 1",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "published": "2026-12-16T20:03:38+00:00",
+      "metric": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
       "lens": "Bom pesquisar",
@@ -215,22 +255,22 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "wrong-nebula/sculta",
+      "title": "HKUDS/Game-Anything",
       "original_title": "",
-      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
-      "published": "2026-12-28T18:32:57+00:00",
-      "metric": "41.3 mil estrelas · Rust",
-      "url": "https://github.com/wrong-nebula/sculta"
+      "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
+      "published": "2026-12-28T16:29:49+00:00",
+      "metric": "9.9 mil estrelas · JavaScript",
+      "url": "https://github.com/HKUDS/Game-Anything"
     },
     {
       "lens": "Bom saber",
-      "source": "Anthropic",
-      "title": "Avançando o padrão de hardware do modelo com braço",
-      "original_title": "Advancing the Model Hardware Standard with Arm",
-      "summary": "Estamos trabalhando com Arm e HHMI Janelia para expandir a gama de dispositivos físicos que os agentes de IA podem operar por meio do Model Hardware Standard.",
-      "published": "2026-12-16T00:00:00+00:00",
+      "source": "Google DeepMind",
+      "title": "Avançando na defesa cibernética de fronteira com Gemini Titanium",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "published": "2026-12-16T16:00:35+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
       "lens": "Bom pesquisar",
@@ -255,46 +295,6 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "HKUDS/Game-Anything",
-      "original_title": "",
-      "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
-      "published": "2026-12-28T16:29:49+00:00",
-      "metric": "9.9 mil estrelas · JavaScript",
-      "url": "https://github.com/HKUDS/Game-Anything"
-    },
-    {
-      "lens": "Bom saber",
-      "source": "Anthropic",
-      "title": "Princípios políticos para incorporar avaliadores independentes em empresas de IA de ponta",
-      "original_title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "summary": "Sete princípios para leis que incorporariam avaliadores independentes dentro de empresas fronteiriças de IA, abrangendo acesso, independência, relatórios públicos e…",
-      "published": "2026-12-15T00:00:00+00:00",
-      "metric": "",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-    },
-    {
-      "lens": "Bom pesquisar",
-      "source": "Hugging Face",
-      "title": "LFM3 até 4,5x mais rápido em laptops e telefones com desenhistas DFlash2",
-      "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "",
-      "published": "2026-12-21T18:12:39+00:00",
-      "metric": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    },
-    {
-      "lens": "Oportunidade",
-      "source": "Google AI",
-      "title": "Um agente criativo mais útil no Google Flow",
-      "original_title": "A more helpful creative agent in Google Flow",
-      "summary": "O agente do Google Flow entra na visualização experimental do AI Ultra, ajudando a transformar briefs em vídeos finalizados com várias cenas em um espaço de trabalho.",
-      "published": "2026-12-15T18:00:00+00:00",
-      "metric": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
-      "lens": "Projeto real",
-      "source": "GitHub",
       "title": "EL4CTEO/fast-anything",
       "original_title": "",
       "summary": "Descubra o que está lento, teste uma correção em uma cópia privada e comprove o tempo economizado, com o diff e o custo de memória. CLI, servidor MCP e plugin para…",
@@ -305,22 +305,22 @@
     {
       "lens": "Bom saber",
       "source": "Anthropic",
-      "title": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na…",
-      "original_title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "summary": "O nosso relatório detalha como Claude foi utilizado numa operação para recrutar fraudulentamente cidadãos estrangeiros para a guerra da Rússia contra a Ucrânia e como…",
-      "published": "2026-12-15T00:00:00+00:00",
+      "title": "Avançando o padrão de hardware do modelo com braço",
+      "original_title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "Estamos trabalhando com Arm e HHMI Janelia para expandir a gama de dispositivos físicos que os agentes de IA podem operar por meio do Model Hardware Standard.",
+      "published": "2026-12-16T00:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
       "lens": "Bom pesquisar",
       "source": "Hugging Face",
-      "title": "Do prompt à ação: controle agente do microduck em Isaac Sim e Jetson Orin Nano",
-      "original_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title": "LFM3 até 4,5x mais rápido em laptops e telefones com desenhistas DFlash2",
+      "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary": "",
-      "published": "2026-12-21T17:08:49+00:00",
+      "published": "2026-12-21T18:12:39+00:00",
       "metric": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ]
 }
