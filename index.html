@@ -73,16 +73,16 @@
       width: 100vw;
       height: 100vh;
       display: grid;
-      grid-template-columns: minmax(0, 1.82fr) minmax(300px, 1fr);
+      grid-template-columns: minmax(0, 1.85fr) minmax(260px, 1fr);
       background: var(--paper);
       opacity: var(--dim);
       transform: translate3d(var(--shift-x), var(--shift-y), 0);
       transition: opacity 420ms var(--ease-out), transform 5000ms ease-in-out;
     }
 
-    /* COLUNA PRINCIPAL — EDITORIAL */
+    /* COLUNA PRINCIPAL — EDITORIAL (calibrada para 960x540 CSS em TV 720p tvdpi e escalável para desktop) */
     .lead-col {
-      padding: 36px 48px 32px 56px;
+      padding: 24px 36px 20px 44px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -95,13 +95,13 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 24px;
-      padding-bottom: 16px;
+      gap: 20px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--hairline);
     }
 
     .edition-name {
-      font-size: 16px;
+      font-size: 14px;
       font-weight: 500;
       line-height: 20px;
       color: var(--ink-2);
@@ -109,7 +109,7 @@
 
     .edition-counter {
       font-family: "Geist Mono", ui-monospace, monospace;
-      font-size: 13px;
+      font-size: 12px;
       line-height: 20px;
       font-variant-numeric: tabular-nums;
       color: var(--ink-3);
@@ -120,7 +120,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 16px 0;
+      padding: 12px 0;
       min-height: 0;
       opacity: 1;
       transform: translateY(0);
@@ -135,12 +135,12 @@
     .article-headline {
       font-family: "Newsreader", Georgia, "Times New Roman", serif;
       font-weight: 400;
-      font-size: clamp(34px, 4vw, 52px);
-      line-height: 1.12;
+      font-size: clamp(26px, 3.3vw, 44px);
+      line-height: 1.15;
       letter-spacing: -0.02em;
       color: var(--ink-1);
       text-wrap: balance;
-      max-width: 19ch;
+      max-width: 24ch;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
@@ -148,13 +148,13 @@
     }
 
     .article-summary {
-      margin-top: 24px;
-      font-size: clamp(18px, 1.75vw, 22px);
+      margin-top: 16px;
+      font-size: clamp(14px, 1.55vw, 20px);
       font-weight: 400;
-      line-height: 1.5;
+      line-height: 1.48;
       color: var(--ink-2);
       text-wrap: pretty;
-      max-width: 58ch;
+      max-width: 56ch;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
@@ -162,12 +162,12 @@
     }
 
     .article-meta {
-      margin-top: 28px;
+      margin-top: 20px;
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 12px;
-      font-size: 14px;
+      gap: 10px;
+      font-size: 13px;
       line-height: 20px;
     }
 
@@ -198,35 +198,36 @@
 
     /* RODAPÉ DE CONTROLE REMOTO (discreto, 4px grid) */
     .remote-bar {
-      padding-top: 16px;
+      padding-top: 12px;
       border-top: 1px solid var(--hairline);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      font-size: 13px;
-      line-height: 20px;
+      gap: 12px;
+      font-size: 12px;
+      line-height: 16px;
       color: var(--ink-3);
     }
 
     .remote-hints {
       display: flex;
       align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
+      gap: 14px;
+      flex-wrap: nowrap;
+      white-space: nowrap;
     }
 
     .hint-item {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
     }
 
     .keycap {
       font-family: "Geist Mono", ui-monospace, monospace;
-      font-size: 11px;
-      line-height: 16px;
-      padding: 2px 6px;
+      font-size: 10px;
+      line-height: 14px;
+      padding: 2px 5px;
       border: 1px solid var(--hairline);
       border-radius: 4px;
       color: var(--ink-2);
@@ -236,7 +237,7 @@
       flex-shrink: 0;
       white-space: nowrap;
       font-family: "Geist Mono", ui-monospace, monospace;
-      font-size: 12px;
+      font-size: 11px;
       color: var(--ink-2);
       opacity: 0;
       transition: opacity 220ms var(--ease-out);
@@ -249,18 +250,18 @@
     /* COLUNA LATERAL — RELÓGIO, FILA VIVA E QR */
     .rail-col {
       border-left: 1px solid var(--hairline);
-      padding: 36px 40px 32px 32px;
+      padding: 24px 32px 20px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
       min-width: 0;
       height: 100vh;
       overflow: hidden;
     }
 
     .clock-wrap {
-      padding-bottom: 16px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--hairline);
     }
 
@@ -268,13 +269,13 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
     }
 
     .clock-time {
       font-family: "Geist", -apple-system, sans-serif;
       font-weight: 400;
-      font-size: clamp(40px, 4.2vw, 52px);
+      font-size: clamp(32px, 3.8vw, 48px);
       line-height: 1;
       letter-spacing: -0.03em;
       font-variant-numeric: tabular-nums;
@@ -283,16 +284,16 @@
 
     .brightness-label {
       font-family: "Geist Mono", ui-monospace, monospace;
-      font-size: 13px;
-      line-height: 20px;
+      font-size: 12px;
+      line-height: 16px;
       color: var(--ink-3);
       white-space: nowrap;
     }
 
     .clock-date {
       margin-top: 6px;
-      font-size: 14px;
-      line-height: 20px;
+      font-size: 13px;
+      line-height: 18px;
       color: var(--ink-2);
     }
 
@@ -306,7 +307,7 @@
     }
 
     .queue-heading {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 500;
       line-height: 16px;
       color: var(--ink-3);
@@ -322,8 +323,8 @@
 
     .queue-item {
       position: relative;
-      padding: 8px 12px;
-      border-radius: 8px;
+      padding: 8px 10px;
+      border-radius: 6px;
       border: 1px solid transparent;
       transition: background-color 220ms var(--ease-out), border-color 220ms var(--ease-out), opacity 220ms var(--ease-out);
       opacity: 0.62;
@@ -337,8 +338,8 @@
     }
 
     .queue-item-lens {
-      font-size: 12px;
-      line-height: 16px;
+      font-size: 11px;
+      line-height: 14px;
       color: var(--ink-3);
       margin-bottom: 2px;
     }
@@ -348,9 +349,9 @@
     }
 
     .queue-item-title {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 400;
-      line-height: 20px;
+      line-height: 18px;
       color: var(--ink-2);
       white-space: nowrap;
       overflow: hidden;
@@ -379,15 +380,15 @@
       border-top: 1px solid var(--hairline);
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     .qr-frame {
-      width: 64px;
-      height: 64px;
+      width: 56px;
+      height: 56px;
       flex-shrink: 0;
-      padding: 5px;
-      border-radius: 8px;
+      padding: 4px;
+      border-radius: 6px;
       background: var(--qr-pad);
       display: flex;
       align-items: center;
@@ -395,8 +396,8 @@
     }
 
     .qr-frame svg {
-      width: 54px;
-      height: 54px;
+      width: 48px;
+      height: 48px;
       display: block;
     }
 
@@ -404,19 +405,19 @@
       min-width: 0;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 2px;
     }
 
     .qr-title {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 500;
-      line-height: 20px;
+      line-height: 18px;
       color: var(--ink-2);
     }
 
     .qr-domain {
       font-family: "Geist Mono", ui-monospace, monospace;
-      font-size: 12px;
+      font-size: 11px;
       line-height: 16px;
       color: var(--ink-3);
       white-space: nowrap;
@@ -630,7 +631,8 @@
 
       function renderQueue() {
         if (!items.length) return;
-        const visibleCount = Math.min(4, items.length);
+        const maxRows = window.innerHeight <= 600 ? 3 : 4;
+        const visibleCount = Math.min(maxRows, items.length);
         let html = "";
         for (let offset = 0; offset < visibleCount; offset++) {
           const idx = (index + offset) % items.length;
