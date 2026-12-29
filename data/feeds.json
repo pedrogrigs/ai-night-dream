@@ -1,0 +1,486 @@
+{
+  "updated_at": "2026-12-29T02:05:37.548211+00:00",
+  "count": 48,
+  "items": [
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published": "2026-12-23T00:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "published": "2026-12-29T02:05:16+00:00",
+      "meta": "220.3k ★ · TypeScript",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Updating Claude’s constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "published": "2026-12-21T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "tag": "GOOGLE DEEPMIND",
+      "bucket": "labs",
+      "source": "DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "published": "2026-12-27T14:50:31+00:00",
+      "meta": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "tag": "SHOW HN · PROJETO",
+      "bucket": "projects",
+      "source": "Hacker News",
+      "title": "AI·rete·RAG – a Rete rule engine decides, RAG explains why",
+      "summary": "Projeto real lançado por builders na comunidade (ai-rete-rag.com).",
+      "published": "2026-09-22T16:15:06+00:00",
+      "meta": "46 pts · 11 com. · ai-rete-rag.com",
+      "url": "https://ai-rete-rag.com/"
+    },
+    {
+      "tag": "ANTHROPIC · ENG",
+      "bucket": "labs",
+      "source": "Anthropic Engineering",
+      "title": "Migrating our Messages API to Rust",
+      "summary": "How we migrated our Messages API from Python to Rust.",
+      "published": "2026-11-25T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "tag": "GOOGLE AI",
+      "bucket": "labs",
+      "source": "Google AI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "published": "2026-12-28T16:00:00+00:00",
+      "meta": "",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "tag": "HUGGING FACE",
+      "bucket": "projects",
+      "source": "Hugging Face",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "published": "2026-12-21T18:12:39+00:00",
+      "meta": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "tag": "MERCADO & IA",
+      "bucket": "business",
+      "source": "TechCrunch AI",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against…",
+      "published": "2026-12-28T22:30:28+00:00",
+      "meta": "",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "published": "2026-12-23T00:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "cogwheel0/conduit",
+      "summary": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and…",
+      "published": "2026-12-29T02:05:16+00:00",
+      "meta": "2.7k ★ · Dart",
+      "url": "https://github.com/cogwheel0/conduit"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "published": "2026-12-21T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "tag": "GOOGLE DEEPMIND",
+      "bucket": "labs",
+      "source": "DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "published": "2026-12-22T14:02:46+00:00",
+      "meta": "",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "tag": "SHOW HN · PROJETO",
+      "bucket": "projects",
+      "source": "Hacker News",
+      "title": "Tines 3B – safe workflow automation for when everyone builds software",
+      "summary": "Projeto real lançado por builders na comunidade (tines.com).",
+      "published": "2026-07-28T14:23:55+00:00",
+      "meta": "27 pts · 2 com. · tines.com",
+      "url": "https://www.tines.com/"
+    },
+    {
+      "tag": "ANTHROPIC · ENG",
+      "bucket": "labs",
+      "source": "Anthropic Engineering",
+      "title": "Building strong safety evaluations",
+      "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "published": "2026-11-13T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+    },
+    {
+      "tag": "GOOGLE AI",
+      "bucket": "labs",
+      "source": "Google AI",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "published": "2026-12-21T16:00:00+00:00",
+      "meta": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "tag": "HUGGING FACE",
+      "bucket": "projects",
+      "source": "Hugging Face",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "published": "2026-12-21T17:08:49+00:00",
+      "meta": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "tag": "MERCADO & IA",
+      "bucket": "business",
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28T21:27:00+00:00",
+      "meta": "",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial…",
+      "published": "2026-12-22T19:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "omnigent-ai/omnigent",
+      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting…",
+      "published": "2026-12-29T02:05:10+00:00",
+      "meta": "12.0k ★ · Python",
+      "url": "https://github.com/omnigent-ai/omnigent"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude…",
+      "published": "2026-12-21T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "tag": "GOOGLE DEEPMIND",
+      "bucket": "labs",
+      "source": "DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "published": "2026-12-16T20:03:38+00:00",
+      "meta": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "tag": "SHOW HN · PROJETO",
+      "bucket": "projects",
+      "source": "Hacker News",
+      "title": "Palmier Pro – Open-source macOS video editor built for AI",
+      "summary": "Projeto real lançado por builders na comunidade (github.com).",
+      "published": "2026-07-23T15:11:37+00:00",
+      "meta": "191 pts · 41 com. · github.com",
+      "url": "https://github.com/palmier-io/palmier-pro"
+    },
+    {
+      "tag": "ANTHROPIC · ENG",
+      "bucket": "labs",
+      "source": "Anthropic Engineering",
+      "title": "The components of agent memory",
+      "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct…",
+      "published": "2026-11-06T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory"
+    },
+    {
+      "tag": "GOOGLE AI",
+      "bucket": "labs",
+      "source": "Google AI",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published": "2026-12-18T16:00:00+00:00",
+      "meta": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "tag": "HUGGING FACE",
+      "bucket": "projects",
+      "source": "Hugging Face",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "published": "2026-12-18T00:00:00+00:00",
+      "meta": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "tag": "MERCADO & IA",
+      "bucket": "business",
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and…",
+      "published": "2026-12-28T20:33:01+00:00",
+      "meta": "",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published": "2026-12-22T12:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "yetone/magpie",
+      "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one…",
+      "published": "2026-12-29T02:03:27+00:00",
+      "meta": "53.1k ★ · Go",
+      "url": "https://github.com/yetone/magpie"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM…",
+      "published": "2026-12-18T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "tag": "GOOGLE DEEPMIND",
+      "bucket": "labs",
+      "source": "DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "published": "2026-12-16T16:00:35+00:00",
+      "meta": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "tag": "SHOW HN · PROJETO",
+      "bucket": "projects",
+      "source": "Hacker News",
+      "title": "Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "summary": "Projeto real lançado por builders na comunidade (github.com).",
+      "published": "2026-07-12T18:28:15+00:00",
+      "meta": "280 pts · 118 com. · github.com",
+      "url": "https://github.com/juggler-ai/juggler"
+    },
+    {
+      "tag": "ANTHROPIC · ENG",
+      "bucket": "labs",
+      "source": "Anthropic Engineering",
+      "title": "Redesigning source control at Anthropic",
+      "summary": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system…",
+      "published": "2026-10-13T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/research/redesigning-source-control"
+    },
+    {
+      "tag": "GOOGLE AI",
+      "bucket": "labs",
+      "source": "Google AI",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "published": "2026-12-17T17:00:00+00:00",
+      "meta": "",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "tag": "HUGGING FACE",
+      "bucket": "projects",
+      "source": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "published": "2026-12-17T19:24:18+00:00",
+      "meta": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "tag": "MERCADO & IA",
+      "bucket": "business",
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "published": "2026-12-27T22:15:00+00:00",
+      "meta": "",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published": "2026-12-22T00:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "thedotmack/claude-mem",
+      "summary": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into…",
+      "published": "2026-12-29T02:02:48+00:00",
+      "meta": "124.5k ★ · TypeScript",
+      "url": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in…",
+      "published": "2026-12-17T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "tag": "GOOGLE DEEPMIND",
+      "bucket": "labs",
+      "source": "DeepMind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "published": "2026-12-15T18:01:30+00:00",
+      "meta": "",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "tag": "SHOW HN · PROJETO",
+      "bucket": "projects",
+      "source": "Hacker News",
+      "title": "Rowboat – Open-source, local-first alternative to Claude Desktop",
+      "summary": "Projeto real lançado por builders na comunidade (github.com).",
+      "published": "2026-07-07T16:10:44+00:00",
+      "meta": "219 pts · 99 com. · github.com",
+      "url": "https://github.com/rowboatlabs/rowboat"
+    },
+    {
+      "tag": "ANTHROPIC · ENG",
+      "bucket": "labs",
+      "source": "Anthropic Engineering",
+      "title": "How we contain Claude across products",
+      "summary": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai…",
+      "published": "2026-05-25T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/research/how-we-contain-claude"
+    },
+    {
+      "tag": "GOOGLE AI",
+      "bucket": "labs",
+      "source": "Google AI",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "published": "2026-12-17T17:00:00+00:00",
+      "meta": "",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "tag": "HUGGING FACE",
+      "bucket": "projects",
+      "source": "Hugging Face",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "published": "2026-12-17T17:52:43+00:00",
+      "meta": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "tag": "MERCADO & IA",
+      "bucket": "business",
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27T19:32:22+00:00",
+      "meta": "",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "tag": "OPENAI",
+      "bucket": "labs",
+      "source": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously…",
+      "published": "2026-12-21T14:00:00+00:00",
+      "meta": "",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "tag": "PROJETO · GITHUB",
+      "bucket": "projects",
+      "source": "GitHub",
+      "title": "sheprd-labs/sheprd",
+      "summary": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local…",
+      "published": "2026-12-29T02:02:48+00:00",
+      "meta": "2.5k ★ · Rust",
+      "url": "https://github.com/sheprd-labs/sheprd"
+    },
+    {
+      "tag": "ANTHROPIC",
+      "bucket": "labs",
+      "source": "Anthropic News",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "meta": "",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    }
+  ]
+}

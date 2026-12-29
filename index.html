@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <title>AI Night Dream</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --dim: 0.44;
+      --ink-primary: #d8d8d8;
+      --ink-secondary: #8a8a8a;
+      --ink-muted: #525252;
+      --ink-faint: #2b2b2b;
+      --line: #1c1c1c;
+      --line-active: #5e5e5e;
+      --shift-x: 0px;
+      --shift-y: 0px;
+    }
+
+    body.mode-day {
+      --dim: 0.86;
+    }
+
+    body.mode-sleep {
+      --dim: 0.42;
+    }
+
+    body.mode-ultra {
+      --dim: 0.26;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #000000 !important;
+      color: var(--ink-primary);
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Roboto", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      user-select: none;
+      cursor: none;
+    }
+
+    .stage {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      padding: 5.5vh 7vw 5vh 7vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: var(--dim);
+      transform: translate3d(var(--shift-x), var(--shift-y), 0);
+      transition: opacity 2.4s ease, transform 6s ease-in-out;
+      background: #000000;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 6px;
+    }
+
+    .pulse-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--ink-secondary);
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.85; }
+    }
+
+    .brand-label {
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(11px, 1.35vw, 15px);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .clock-block {
+      text-align: right;
+      line-height: 1;
+    }
+
+    .clock-time {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Roboto", sans-serif;
+      font-weight: 200;
+      font-variant-numeric: tabular-nums;
+      font-size: clamp(44px, 6.8vw, 88px);
+      letter-spacing: -0.03em;
+      color: var(--ink-primary);
+    }
+
+    .clock-date {
+      margin-top: 8px;
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(11px, 1.25vw, 15px);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* MAIN SPOTLIGHT */
+    .spotlight-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 2vh 0;
+    }
+
+    .spotlight {
+      width: 100%;
+      max-width: 960px;
+      transition: opacity 1.35s ease, transform 1.35s ease;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .spotlight.fading {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .tag-pill {
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(11px, 1.25vw, 14px);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      border: 1px solid var(--ink-faint);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .meta-detail {
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(11px, 1.2vw, 14px);
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .headline {
+      font-weight: 300;
+      font-size: clamp(28px, 4.1vw, 52px);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      margin-bottom: 20px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .summary {
+      font-weight: 300;
+      font-size: clamp(16px, 1.9vw, 23px);
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      max-width: 820px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* FOOTER / UP NEXT */
+    .footer {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 1px;
+      background: var(--line);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: var(--line-active);
+      transition: width linear;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .up-next {
+      flex: 1;
+      min-width: 0;
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(11px, 1.2vw, 14px);
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .up-next strong {
+      font-weight: 500;
+      color: var(--ink-secondary);
+      letter-spacing: 0.12em;
+      margin-right: 10px;
+    }
+
+    .status-right {
+      flex-shrink: 0;
+      font-family: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+      font-size: clamp(10px, 1.1vw, 13px);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+
+    /* Tiny unobtrusive toast only when manually toggling via keyboard on desktop */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: ui-monospace, "SF Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #888;
+      border: 1px solid #222;
+      background: #000;
+      padding: 6px 14px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .toast.show {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body class="mode-sleep">
+  <main class="stage" id="stage">
+    <header class="topbar">
+      <div class="brand">
+        <span class="pulse-dot"></span>
+        <span class="brand-label" id="modeLabel">MODO SONO · RADAR IA</span>
+      </div>
+      <div class="clock-block">
+        <div class="clock-time" id="clockTime">--:--</div>
+        <div class="clock-date" id="clockDate">---</div>
+      </div>
+    </header>
+
+    <section class="spotlight-wrap">
+      <article class="spotlight" id="spotlight">
+        <div class="meta-row">
+          <span class="tag-pill" id="itemTag">RADAR IA</span>
+          <span class="meta-detail" id="itemMeta">sincronizando fontes…</span>
+        </div>
+        <h1 class="headline" id="itemTitle">Carregando inteligência artificial, projetos e inovação</h1>
+        <p class="summary" id="itemSummary">OpenAI · Anthropic · Google DeepMind · Hugging Face · GitHub · Show HN</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="footer-row">
+        <div class="up-next" id="upNext"><strong>PRÓXIMO</strong><span>—</span></div>
+        <div class="status-right" id="statusRight">00 / 00</div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const SLIDE_MS = 28000;
+      const REFRESH_MS = 20 * 60 * 1000;
+      const DRIFT_MS = 90 * 1000;
+
+      const params = new URLSearchParams(window.location.search);
+      const forcedMode = params.get("mode"); // sleep | ultra | day | null (auto)
+      const forcedDim = params.get("dim");
+
+      const elStage = document.getElementById("stage");
+      const elModeLabel = document.getElementById("modeLabel");
+      const elClockTime = document.getElementById("clockTime");
+      const elClockDate = document.getElementById("clockDate");
+      const elSpotlight = document.getElementById("spotlight");
+      const elTag = document.getElementById("itemTag");
+      const elMeta = document.getElementById("itemMeta");
+      const elTitle = document.getElementById("itemTitle");
+      const elSummary = document.getElementById("itemSummary");
+      const elUpNext = document.getElementById("upNext");
+      const elStatusRight = document.getElementById("statusRight");
+      const elProgress = document.getElementById("progressFill");
+      const elToast = document.getElementById("toast");
+
+      let items = [
+        {
+          tag: "RADAR IA",
+          source: "AI Night Dream",
+          title: "OpenAI, Anthropic, Google DeepMind & projetos reais em tempo real",
+          summary: "Tela minimalista preto e branco otimizada para baixo brilho noturno.",
+          published: new Date().toISOString(),
+          meta: "modo ambiente"
+        }
+      ];
+
+      let index = 0;
+      let paused = false;
+      let slideTimer = null;
+      let currentMode = forcedMode || "auto";
+
+      const DAYS_PT = ["DOM", "SEG", "TER", "QUA", "QUI", "SEX", "SÁB"];
+      const MONTHS_PT = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"];
+
+      function applyBrightnessMode() {
+        const hour = new Date().getHours();
+        let active = currentMode;
+        if (active === "auto") {
+          active = (hour >= 22 || hour < 7) ? "sleep" : "day";
+        }
+        document.body.classList.remove("mode-sleep", "mode-ultra", "mode-day");
+        document.body.classList.add("mode-" + active);
+
+        if (forcedDim) {
+          document.documentElement.style.setProperty("--dim", forcedDim);
+        }
+
+        const labelMap = {
+          sleep: "MODO SONO · RADAR IA",
+          ultra: "SONO PROFUNDO · RADAR IA",
+          day: "AMBIENTE · RADAR IA"
+        };
+        elModeLabel.textContent = labelMap[active] || "RADAR IA";
+      }
+
+      function updateClock() {
+        const now = new Date();
+        const hh = String(now.getHours()).padStart(2, "0");
+        const mm = String(now.getMinutes()).padStart(2, "0");
+        elClockTime.textContent = hh + ":" + mm;
+        elClockDate.textContent =
+          DAYS_PT[now.getDay()] + ", " + String(now.getDate()).padStart(2, "0") + " " + MONTHS_PT[now.getMonth()];
+        applyBrightnessMode();
+      }
+
+      function relativeTime(iso) {
+        if (!iso) return "";
+        const diffMs = Date.now() - Date.parse(iso);
+        if (isNaN(diffMs) || diffMs < 0) return "";
+        const mins = Math.floor(diffMs / 60000);
+        if (mins < 60) return "há " + Math.max(1, mins) + " min";
+        const hrs = Math.floor(mins / 60);
+        if (hrs < 24) return "há " + hrs + "h";
+        const days = Math.floor(hrs / 24);
+        if (days < 30) return "há " + days + "d";
+        return "";
+      }
+
+      function restartProgress() {
+        elProgress.style.transition = "none";
+        elProgress.style.width = "0%";
+        void elProgress.offsetWidth;
+        if (!paused) {
+          elProgress.style.transition = "width " + SLIDE_MS + "ms linear";
+          elProgress.style.width = "100%";
+        }
+      }
+
+      function renderSlide(instant) {
+        if (!items.length) return;
+        const item = items[index % items.length];
+        const nextItem = items[(index + 1) % items.length];
+
+        const paint = () => {
+          elTag.textContent = item.tag || item.source || "IA";
+          const metaParts = [];
+          if (item.source && item.source.toUpperCase() !== (item.tag || "").toUpperCase()) {
+            metaParts.push(item.source);
+          }
+          if (item.meta) metaParts.push(item.meta);
+          const rel = relativeTime(item.published);
+          if (rel) metaParts.push(rel);
+          elMeta.textContent = metaParts.join(" · ") || "ao vivo";
+
+          elTitle.textContent = item.title || "";
+          elSummary.textContent = item.summary || "";
+          elSummary.style.display = item.summary ? "-webkit-box" : "none";
+
+          const nextText = (nextItem.tag ? "[" + nextItem.tag + "] " : "") + (nextItem.title || "");
+          elUpNext.innerHTML = "<strong>PRÓXIMO</strong>" + escapeHtml(nextText);
+
+          const curStr = String((index % items.length) + 1).padStart(2, "0");
+          const totStr = String(items.length).padStart(2, "0");
+          elStatusRight.textContent = curStr + " / " + totStr;
+
+          elSpotlight.classList.remove("fading");
+          restartProgress();
+        };
+
+        if (instant) {
+          paint();
+        } else {
+          elSpotlight.classList.add("fading");
+          setTimeout(paint, 1250);
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function scheduleNext() {
+        clearTimeout(slideTimer);
+        if (paused) return;
+        slideTimer = setTimeout(() => {
+          index = (index + 1) % items.length;
+          renderSlide(false);
+          scheduleNext();
+        }, SLIDE_MS);
+      }
+
+      function subtleDrift() {
+        const x = Math.round((Math.random() - 0.5) * 28);
+        const y = Math.round((Math.random() - 0.5) * 18);
+        document.documentElement.style.setProperty("--shift-x", x + "px");
+        document.documentElement.style.setProperty("--shift-y", y + "px");
+      }
+
+      async function fetchCuratedFeeds() {
+        let loaded = [];
+        try {
+          const resp = await fetch("data/feeds.json?t=" + Date.now(), { cache: "no-store" });
+          if (resp.ok) {
+            const data = await resp.json();
+            if (Array.isArray(data.items) && data.items.length > 0) {
+              loaded = data.items;
+            }
+          }
+        } catch (e) {}
+
+        // Also try live HN Show HN AI bonus if curated feed failed
+        if (loaded.length === 0) {
+          try {
+            const r = await fetch(
+              "https://hn.algolia.com/api/v1/search?query=AI%20OR%20LLM%20OR%20Claude%20OR%20OpenAI&tags=story&numericFilters=points>80&hitsPerPage=15"
+            );
+            if (r.ok) {
+              const d = await r.json();
+              loaded = (d.hits || []).map((h) => ({
+                tag: "RADAR · HN",
+                source: "Hacker News",
+                title: h.title,
+                summary: "Discussão em alta em inteligência artificial e tecnologia.",
+                published: h.created_at,
+                meta: (h.points || 0) + " pts"
+              }));
+            }
+          } catch (e) {}
+        }
+
+        if (loaded.length > 0) {
+          const firstLoad = items.length <= 1;
+          items = loaded;
+          if (index >= items.length) index = 0;
+          if (firstLoad) {
+            renderSlide(true);
+            scheduleNext();
+          }
+        }
+      }
+
+      function showToast(msg) {
+        elToast.textContent = msg;
+        elToast.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => elToast.classList.remove("show"), 1800);
+      }
+
+      // Keyboard controls for preview / testing
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") {
+          index = (index + 1) % items.length;
+          renderSlide(true);
+          scheduleNext();
+        } else if (e.key === "ArrowLeft") {
+          index = (index - 1 + items.length) % items.length;
+          renderSlide(true);
+          scheduleNext();
+        } else if (e.key === " ") {
+          paused = !paused;
+          showToast(paused ? "PAUSADO" : "RETOMADO");
+          restartProgress();
+          scheduleNext();
+        } else if (e.key.toLowerCase() === "n") {
+          const cycle = ["sleep", "ultra", "day"];
+          const next = cycle[(cycle.indexOf(currentMode) + 1) % cycle.length];
+          currentMode = next;
+          applyBrightnessMode();
+          showToast("MODO: " + next.toUpperCase());
+        } else if (e.key.toLowerCase() === "r") {
+          fetchCuratedFeeds();
+          showToast("ATUALIZANDO FEEDS…");
+        }
+      });
+
+      // Init
+      updateClock();
+      setInterval(updateClock, 15000);
+      setInterval(subtleDrift, DRIFT_MS);
+      setInterval(fetchCuratedFeeds, REFRESH_MS);
+      fetchCuratedFeeds();
+    })();
+  </script>
+</body>
+</html>
