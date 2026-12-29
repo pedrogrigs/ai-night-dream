@@ -64,7 +64,21 @@ RSS_SOURCES = [
         "bucket": "business",
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "limit": 7,
+        "limit": 6,
+    },
+    {
+        "tag": "PRODUTO · LAUNCH",
+        "bucket": "business",
+        "source": "Product Hunt",
+        "url": "https://www.producthunt.com/feed",
+        "limit": 6,
+    },
+    {
+        "tag": "IA · BUILDERS",
+        "bucket": "projects",
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "limit": 5,
     },
 ]
 
@@ -173,18 +187,18 @@ def fetch_rss(cfg: dict) -> list[dict]:
 
 def fetch_github_ai() -> list[dict]:
     items_out: list[dict] = []
-    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=14)).strftime("%Y-%m-%d")
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=45)).strftime("%Y-%m-%d")
     queries = [
-        f"topic:ai-agents pushed:>{since} stars:>500",
-        f"topic:llm pushed:>{since} stars:>1000",
-        f"topic:mcp pushed:>{since} stars:>300",
+        f"created:>{since} topic:ai-agents stars:>80",
+        f"created:>{since} topic:llm stars:>100",
+        f"created:>{since} topic:ai stars:>150",
     ]
     seen: set[str] = set()
     for q in queries:
         url = (
             "https://api.github.com/search/repositories?q="
             + urllib.parse.quote(q)
-            + "&sort=updated&order=desc&per_page=8"
+            + "&sort=stars&order=desc&per_page=6"
         )
         try:
             data = json.loads(http_get(url))
@@ -300,10 +314,12 @@ def interleave(items: list[dict]) -> list[dict]:
         "OpenAI",
         "GitHub",
         "Anthropic News",
+        "Product Hunt",
         "DeepMind",
         "Hacker News",
         "Anthropic Engineering",
         "Google AI",
+        "Simon Willison",
         "Hugging Face",
         "TechCrunch AI",
     ]
