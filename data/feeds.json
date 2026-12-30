@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:18:13.208059+00:00",
+  "updated_at": "2026-12-30T23:51:09.849847+00:00",
   "count": 32,
   "items": [
     {
@@ -14,13 +14,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "HKUDS/Game-Anything",
-      "original_title": "",
-      "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
-      "published": "2026-12-30T18:10:38+00:00",
-      "metric": "10.1 mil estrelas · JavaScript",
-      "url": "https://github.com/HKUDS/Game-Anything"
+      "source": "Show HN",
+      "title": "AI·rete·RAG",
+      "original_title": "AI·rete·RAG",
+      "summary": "um mecanismo de regras Rete decide, RAG explica por que",
+      "published": "2026-09-22T16:15:06+00:00",
+      "metric": "46 pontos · 11 comentários · ai-rete-rag.com",
+      "url": "https://ai-rete-rag.com/"
     },
     {
       "lens": "Bom saber",
@@ -54,13 +54,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "walidboulanouar/freefall",
-      "original_title": "",
-      "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
-      "published": "2026-12-30T17:25:09+00:00",
-      "metric": "47.6 mil estrelas · Python",
-      "url": "https://github.com/walidboulanouar/freefall"
+      "source": "Show HN",
+      "title": "Dentes 3B",
+      "original_title": "Tines 3B",
+      "summary": "automação segura do workflow para quando todos criam software",
+      "published": "2026-07-28T14:23:55+00:00",
+      "metric": "27 pontos · 2 comentários · tines.com",
+      "url": "https://www.tines.com/"
     },
     {
       "lens": "Bom saber",
@@ -94,13 +94,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "microsoft/FreeHand",
-      "original_title": "",
-      "summary": "A lição amarga, aplicada aos agentes de segurança: workflows predefinidos ajudam os modelos mais fracos, mas impedem os modelos mais avançados. O Freehand mantém apenas…",
-      "published": "2026-12-30T16:46:29+00:00",
-      "metric": "15.4 mil estrelas · Python",
-      "url": "https://github.com/microsoft/FreeHand"
+      "source": "Show HN",
+      "title": "Palmier Pro",
+      "original_title": "Palmier Pro",
+      "summary": "Editor de vídeo macOS open-source desenvolvido para IA",
+      "published": "2026-07-23T15:11:37+00:00",
+      "metric": "191 pontos · 41 comentários · github.com",
+      "url": "https://github.com/palmier-io/palmier-pro"
     },
     {
       "lens": "Bom saber",
@@ -134,13 +134,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "nexu-io/opengame",
-      "original_title": "",
-      "summary": "The Super Game Agent – envie seu primeiro jogo de US$ 100 mil com IA. Unity & Unreal para mais de 20 agentes de codificação (Claude Code, Codex, DeepSeek) com mais de…",
-      "published": "2026-12-30T14:26:51+00:00",
-      "metric": "8.2 mil estrelas · TypeScript",
-      "url": "https://github.com/nexu-io/opengame"
+      "source": "Show HN",
+      "title": "Malabarista",
+      "original_title": "Juggler",
+      "summary": "um agente de codificação GUI open-source, do criador do JUCE",
+      "published": "2026-07-12T18:28:15+00:00",
+      "metric": "280 pontos · 118 comentários · github.com",
+      "url": "https://github.com/juggler-ai/juggler"
     },
     {
       "lens": "Bom saber",
@@ -174,13 +174,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "PopostAI/popost",
-      "original_title": "",
-      "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
-      "published": "2026-12-30T13:19:36+00:00",
-      "metric": "13.6 mil estrelas · TypeScript",
-      "url": "https://github.com/PopostAI/popost"
+      "source": "Show HN",
+      "title": "Barco a remo",
+      "original_title": "Rowboat",
+      "summary": "Alternativa open-source e local para Claude Desktop",
+      "published": "2026-07-07T16:10:44+00:00",
+      "metric": "219 pontos · 99 comentários · github.com",
+      "url": "https://github.com/rowboatlabs/rowboat"
     },
     {
       "lens": "Bom saber",
@@ -214,13 +214,13 @@
     },
     {
       "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "alesha-pro/llm.asm",
-      "original_title": "",
-      "summary": "Além do Linux, CUDA e do sistema operacional: sistema operacional de IA autoevolutivo UEFI Ring-0 bare-metal executando Qwen4-35B-A3B em um único RTX 3090 em puro…",
-      "published": "2026-12-30T09:29:56+00:00",
-      "metric": "9.9 mil estrelas · Assembly",
-      "url": "https://github.com/alesha-pro/llm.asm"
+      "source": "Show HN",
+      "title": "Roteamento inteligente de modelos diretamente em Claude, Codex e Cursor",
+      "original_title": "Smart model routing directly in Claude, Codex and Cursor",
+      "summary": "",
+      "published": "2026-06-26T16:40:11+00:00",
+      "metric": "216 pontos · 113 comentários · github.com",
+      "url": "https://github.com/workweave/router"
     },
     {
       "lens": "Bom saber",
@@ -253,16 +253,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "wrong-nebula/sculta",
-      "original_title": "",
-      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
-      "published": "2026-12-29T09:22:53+00:00",
-      "metric": "42.4 mil estrelas · Rust",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
-    {
       "lens": "Bom saber",
       "source": "Google DeepMind",
       "title": "Avançando na defesa cibernética de fronteira com Gemini Titanium",
@@ -293,16 +283,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "EL4CTEO/fast-anything",
-      "original_title": "",
-      "summary": "Descubra o que está lento, teste uma correção em uma cópia privada e comprove o tempo economizado, com o diff e o custo de memória. CLI, servidor MCP e plugin para…",
-      "published": "2026-12-24T12:33:42+00:00",
-      "metric": "8.7 mil estrelas · Rust",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    },
-    {
       "lens": "Bom saber",
       "source": "Anthropic",
       "title": "Avançando o padrão de hardware do modelo com braço",
@@ -321,6 +301,26 @@
       "published": "2026-12-21T18:12:39+00:00",
       "metric": "",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "lens": "Oportunidade",
+      "source": "Google AI",
+      "title": "Um agente criativo mais útil no Google Flow",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "summary": "O agente do Google Flow entra na visualização experimental do AI Ultra, ajudando a transformar briefs em vídeos finalizados com várias cenas em um espaço de trabalho.",
+      "published": "2026-12-15T18:00:00+00:00",
+      "metric": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "lens": "Bom saber",
+      "source": "Google DeepMind",
+      "title": "Lyria 4: Evoluindo a geração musical para a coprodução",
+      "original_title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "published": "2026-12-15T18:01:30+00:00",
+      "metric": "",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     }
   ]
 }
