@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:08:02.328131+00:00",
+  "updated_at": "2026-12-30T10:59:31.092294+00:00",
   "count": 32,
   "items": [
     {
@@ -15,12 +15,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "walidboulanouar/freefall",
+      "title": "microsoft/FreeHand",
       "original_title": "",
-      "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, isso clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
-      "published": "2026-12-30T03:00:51+00:00",
-      "metric": "47.1 mil estrelas · Python",
-      "url": "https://github.com/walidboulanouar/freefall"
+      "summary": "A lição amarga, aplicada aos agentes de segurança: workflows predefinidos ajudam os modelos mais fracos, mas impedem os modelos mais avançados. O Freehand mantém apenas…",
+      "published": "2026-12-30T10:47:20+00:00",
+      "metric": "15.3 mil estrelas · Python",
+      "url": "https://github.com/microsoft/FreeHand"
     },
     {
       "lens": "Bom saber",
@@ -55,12 +55,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "microsoft/FreeHand",
+      "title": "PopostAI/popost",
       "original_title": "",
-      "summary": "A lição amarga, aplicada aos agentes de segurança: workflows predefinidos ajudam os modelos mais fracos, mas impedem os modelos mais avançados. O Freehand mantém apenas…",
-      "published": "2026-12-30T02:05:53+00:00",
-      "metric": "15.2 mil estrelas · Python",
-      "url": "https://github.com/microsoft/FreeHand"
+      "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
+      "published": "2026-12-30T09:47:16+00:00",
+      "metric": "13.5 mil estrelas · TypeScript",
+      "url": "https://github.com/PopostAI/popost"
     },
     {
       "lens": "Bom saber",
@@ -98,7 +98,7 @@
       "title": "alesha-pro/llm.asm",
       "original_title": "",
       "summary": "Além do Linux, CUDA e do sistema operacional: sistema operacional de IA autoevolutivo UEFI Ring-0 bare-metal executando Qwen4-35B-A3B em um único RTX 3090 em puro…",
-      "published": "2026-12-29T21:32:08+00:00",
+      "published": "2026-12-30T09:29:56+00:00",
       "metric": "9.9 mil estrelas · Assembly",
       "url": "https://github.com/alesha-pro/llm.asm"
     },
@@ -138,7 +138,7 @@
       "title": "nexu-io/opengame",
       "original_title": "",
       "summary": "The Super Game Agent – envie seu primeiro jogo de US$ 100 mil com IA. Unity & Unreal para mais de 20 agentes de codificação (Claude Code, Codex, DeepSeek) com mais de…",
-      "published": "2026-12-29T19:55:14+00:00",
+      "published": "2026-12-30T09:15:16+00:00",
       "metric": "8.1 mil estrelas · TypeScript",
       "url": "https://github.com/nexu-io/opengame"
     },
@@ -175,12 +175,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "PopostAI/popost",
+      "title": "HKUDS/Game-Anything",
       "original_title": "",
-      "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
-      "published": "2026-12-29T16:20:17+00:00",
-      "metric": "13.3 mil estrelas · TypeScript",
-      "url": "https://github.com/PopostAI/popost"
+      "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
+      "published": "2026-12-30T07:17:03+00:00",
+      "metric": "10.1 mil estrelas · JavaScript",
+      "url": "https://github.com/HKUDS/Game-Anything"
     },
     {
       "lens": "Bom saber",
@@ -197,7 +197,7 @@
       "source": "Anthropic",
       "title": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
       "original_title": "Piloting a speed limit on AI self-improvement",
-      "summary": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades durante 14 dias.",
+      "summary": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades por 14 dias.",
       "published": "2026-12-21T00:00:00+00:00",
       "metric": "",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
@@ -215,12 +215,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "wrong-nebula/sculta",
+      "title": "walidboulanouar/freefall",
       "original_title": "",
-      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
-      "published": "2026-12-29T09:22:53+00:00",
-      "metric": "42.0 mil estrelas · Rust",
-      "url": "https://github.com/wrong-nebula/sculta"
+      "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
+      "published": "2026-12-30T06:58:55+00:00",
+      "metric": "47.4 mil estrelas · Python",
+      "url": "https://github.com/walidboulanouar/freefall"
     },
     {
       "lens": "Bom saber",
@@ -255,12 +255,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "HKUDS/Game-Anything",
+      "title": "wrong-nebula/sculta",
       "original_title": "",
-      "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
-      "published": "2026-12-29T02:51:49+00:00",
-      "metric": "10.0 mil estrelas · JavaScript",
-      "url": "https://github.com/HKUDS/Game-Anything"
+      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
+      "published": "2026-12-29T09:22:53+00:00",
+      "metric": "42.2 mil estrelas · Rust",
+      "url": "https://github.com/wrong-nebula/sculta"
     },
     {
       "lens": "Bom saber",
@@ -287,7 +287,7 @@
       "source": "Google AI",
       "title": "Apresentando EmbeddingGemma para Biomedicina",
       "original_title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Crie pesquisa e classificação multimodal privada em texto, imagens e dados de célula única com EmbeddingGemma para biomedicina.",
+      "summary": "Crie pesquisa e classificação privada e multimodal em texto, imagens e dados unicelulares com EmbeddingGemma para biomedicina.",
       "published": "2026-12-17T17:00:00+00:00",
       "metric": "",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
