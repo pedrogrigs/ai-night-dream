@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:34:55.595740+00:00",
+  "updated_at": "2026-12-31T20:18:02.452510+00:00",
   "count": 32,
   "items": [
     {
@@ -15,12 +15,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "EL4CTEO/fast-anything",
+      "title": "microsoft/FreeHand",
       "original_title": "",
-      "summary": "Descubra o que está lento, teste uma correção em uma cópia privada e comprove o tempo economizado, com o diff e o custo de memória. CLI, servidor MCP e plugin para…",
-      "published": "2026-12-31T12:32:42+00:00",
-      "metric": "8.7 mil estrelas · Rust",
-      "url": "https://github.com/EL4CTEO/fast-anything"
+      "summary": "A lição amarga, aplicada aos agentes de segurança: workflows predefinidos ajudam os modelos mais fracos, mas impedem os modelos mais avançados. O Freehand mantém apenas…",
+      "published": "2026-12-31T19:34:32+00:00",
+      "metric": "15.5 mil estrelas · Python",
+      "url": "https://github.com/microsoft/FreeHand"
     },
     {
       "lens": "Bom saber",
@@ -58,8 +58,8 @@
       "title": "future-agi/omega",
       "original_title": "",
       "summary": "Estrutura open-source de próxima geração para agentes e equipes de agentes autônomos de IA de longa execução e autoaperfeiçoamento (Apache-2.0)",
-      "published": "2026-12-31T09:54:42+00:00",
-      "metric": "8.3 mil estrelas · TypeScript",
+      "published": "2026-12-31T19:15:49+00:00",
+      "metric": "8.4 mil estrelas · TypeScript",
       "url": "https://github.com/future-agi/omega"
     },
     {
@@ -95,12 +95,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "microsoft/FreeHand",
+      "title": "EL4CTEO/fast-anything",
       "original_title": "",
-      "summary": "A lição amarga, aplicada aos agentes de segurança: workflows predefinidos ajudam os modelos mais fracos, mas impedem os modelos mais avançados. O Freehand mantém apenas…",
-      "published": "2026-12-31T09:54:11+00:00",
-      "metric": "15.5 mil estrelas · Python",
-      "url": "https://github.com/microsoft/FreeHand"
+      "summary": "Descubra o que está lento, teste uma correção em uma cópia privada e comprove o tempo economizado, com o diff e o custo de memória. CLI, servidor MCP e plugin para…",
+      "published": "2026-12-31T18:20:41+00:00",
+      "metric": "8.8 mil estrelas · Rust",
+      "url": "https://github.com/EL4CTEO/fast-anything"
     },
     {
       "lens": "Bom saber",
@@ -138,7 +138,7 @@
       "title": "alesha-pro/llm.asm",
       "original_title": "",
       "summary": "Além do Linux, CUDA e do sistema operacional: sistema operacional de IA autoevolutivo UEFI Ring-0 bare-metal executando Qwen4-35B-A3B em um único RTX 3090 em puro…",
-      "published": "2026-12-31T09:44:17+00:00",
+      "published": "2026-12-31T15:32:21+00:00",
       "metric": "10.0 mil estrelas · Assembly",
       "url": "https://github.com/alesha-pro/llm.asm"
     },
@@ -179,7 +179,7 @@
       "original_title": "",
       "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
       "published": "2026-12-31T05:14:07+00:00",
-      "metric": "13.9 mil estrelas · TypeScript",
+      "metric": "14.0 mil estrelas · TypeScript",
       "url": "https://github.com/PopostAI/popost"
     },
     {
@@ -259,7 +259,7 @@
       "original_title": "",
       "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
       "published": "2026-12-30T17:25:09+00:00",
-      "metric": "48.1 mil estrelas · Python",
+      "metric": "48.2 mil estrelas · Python",
       "url": "https://github.com/walidboulanouar/freefall"
     },
     {
@@ -299,7 +299,7 @@
       "original_title": "",
       "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
       "published": "2026-12-29T09:22:53+00:00",
-      "metric": "42.9 mil estrelas · Rust",
+      "metric": "43.0 mil estrelas · Rust",
       "url": "https://github.com/wrong-nebula/sculta"
     },
     {
@@ -315,12 +315,12 @@
     {
       "lens": "Bom pesquisar",
       "source": "Hugging Face",
-      "title": "LFM3 até 4,5x mais rápido em laptops e telefones com desenhistas DFlash2",
-      "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "title": "Agentic Resource Discovery 1.0 e Banyan: conectando agentes aos dados abertos do mundo",
+      "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "summary": "",
-      "published": "2026-12-21T18:12:39+00:00",
+      "published": "2026-12-30T00:00:00+00:00",
       "metric": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     }
   ]
 }
