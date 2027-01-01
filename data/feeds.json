@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:45:20.278498+00:00",
+  "updated_at": "2027-01-01T16:59:03.050178+00:00",
   "count": 32,
   "items": [
     {
@@ -15,12 +15,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "future-agi/omega",
+      "title": "EL4CTEO/fast-anything",
       "original_title": "",
-      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "published": "2027-01-01T08:17:19+00:00",
-      "metric": "8.5 mil estrelas · TypeScript",
-      "url": "https://github.com/future-agi/omega"
+      "summary": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+      "published": "2027-01-01T16:55:29+00:00",
+      "metric": "8.8 mil estrelas · Rust",
+      "url": "https://github.com/EL4CTEO/fast-anything"
     },
     {
       "lens": "Bom saber",
@@ -55,12 +55,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "HKUDS/Game-Anything",
+      "title": "future-agi/omega",
       "original_title": "",
-      "summary": "Game-Anything: Play Games. Learn Anything",
-      "published": "2027-01-01T07:40:39+00:00",
-      "metric": "10.2 mil estrelas · JavaScript",
-      "url": "https://github.com/HKUDS/Game-Anything"
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "published": "2027-01-01T14:48:14+00:00",
+      "metric": "8.6 mil estrelas · TypeScript",
+      "url": "https://github.com/future-agi/omega"
     },
     {
       "lens": "Bom saber",
@@ -95,12 +95,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "nexu-io/opengame",
+      "title": "HKUDS/Game-Anything",
       "original_title": "",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix…",
-      "published": "2027-01-01T06:48:44+00:00",
-      "metric": "8.3 mil estrelas · TypeScript",
-      "url": "https://github.com/nexu-io/opengame"
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "published": "2027-01-01T07:40:39+00:00",
+      "metric": "10.3 mil estrelas · JavaScript",
+      "url": "https://github.com/HKUDS/Game-Anything"
     },
     {
       "lens": "Bom saber",
@@ -135,12 +135,12 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "EL4CTEO/fast-anything",
+      "title": "nexu-io/opengame",
       "original_title": "",
-      "summary": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
-      "published": "2026-12-31T18:20:41+00:00",
-      "metric": "8.8 mil estrelas · Rust",
-      "url": "https://github.com/EL4CTEO/fast-anything"
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix…",
+      "published": "2027-01-01T06:48:44+00:00",
+      "metric": "8.3 mil estrelas · TypeScript",
+      "url": "https://github.com/nexu-io/opengame"
     },
     {
       "lens": "Bom saber",
@@ -179,7 +179,7 @@
       "original_title": "",
       "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates…",
       "published": "2026-12-31T05:14:07+00:00",
-      "metric": "14.1 mil estrelas · TypeScript",
+      "metric": "14.3 mil estrelas · TypeScript",
       "url": "https://github.com/PopostAI/popost"
     },
     {
@@ -219,7 +219,7 @@
       "original_title": "",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "published": "2026-12-30T17:25:09+00:00",
-      "metric": "48.4 mil estrelas · Python",
+      "metric": "48.6 mil estrelas · Python",
       "url": "https://github.com/walidboulanouar/freefall"
     },
     {
@@ -259,7 +259,7 @@
       "original_title": "",
       "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "published": "2026-12-29T09:22:53+00:00",
-      "metric": "43.3 mil estrelas · Rust",
+      "metric": "43.5 mil estrelas · Rust",
       "url": "https://github.com/wrong-nebula/sculta"
     },
     {
@@ -299,7 +299,7 @@
       "original_title": "",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline…",
       "published": "2026-12-28T07:22:11+00:00",
-      "metric": "10.0 mil estrelas · Python",
+      "metric": "10.1 mil estrelas · Python",
       "url": "https://github.com/51bodila/all-uncensored-ai"
     },
     {
