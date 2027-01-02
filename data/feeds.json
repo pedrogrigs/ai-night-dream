@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:59:21.689663+00:00",
+  "updated_at": "2027-01-02T09:54:11.939615+00:00",
   "count": 32,
   "items": [
     {
@@ -18,8 +18,8 @@
       "title": "future-agi/omega",
       "original_title": "",
       "summary": "Estrutura open-source de próxima geração para agentes e equipes de agentes autônomos de IA de longa execução e autoaperfeiçoamento (Apache-2.0)",
-      "published": "2027-01-02T02:52:54+00:00",
-      "metric": "8.6 mil estrelas · TypeScript",
+      "published": "2027-01-02T09:28:43+00:00",
+      "metric": "8.7 mil estrelas · TypeScript",
       "url": "https://github.com/future-agi/omega"
     },
     {
@@ -31,46 +31,6 @@
       "published": "2026-12-23T00:00:00+00:00",
       "metric": "",
       "url": "https://openai.com/index/animating-worlds"
-    },
-    {
-      "lens": "Bom pesquisar",
-      "source": "Google DeepMind",
-      "title": "Proteções de criptoanálise dedicadas para Gemini",
-      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "published": "2026-12-27T14:50:31+00:00",
-      "metric": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    },
-    {
-      "lens": "Oportunidade",
-      "source": "Google DeepMind",
-      "title": "Trazendo supervisão de segurança em tempo real para agentes de IA",
-      "original_title": "Bringing real-time security oversight to AI agents",
-      "summary": "Uma avaliação inicial do agente de supervisão de segurança integrado do Google DeepMind.",
-      "published": "2026-12-22T14:02:46+00:00",
-      "metric": "",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "lens": "Projeto real",
-      "source": "GitHub",
-      "title": "EL4CTEO/fast-anything",
-      "original_title": "",
-      "summary": "Saiba por que seu código está lento e se sua correção funcionou. Análise de desempenho para desenvolvedores e agentes de IA.",
-      "published": "2027-01-01T21:17:24+00:00",
-      "metric": "8.8 mil estrelas · Rust",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    },
-    {
-      "lens": "Bom saber",
-      "source": "OpenAI",
-      "title": "GPT-Ada ajuda físicos a progredir em problemas de décadas",
-      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "Em duas pré-impressões, os físicos descrevem como o GPT-Ada os ajudou a modelar um universo em aceleração e a aproximar-se da simulação do Modelo Padrão em tempo real.",
-      "published": "2026-12-21T06:00:00+00:00",
-      "metric": "",
-      "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "lens": "Bom pesquisar",
@@ -98,19 +58,19 @@
       "title": "nexu-io/opengame",
       "original_title": "",
       "summary": "The Super Game Agent – envie seu primeiro jogo de US$ 100 mil com IA. Unity & Unreal para mais de 20 agentes de codificação (Claude Code, Codex, DeepSeek) com mais de…",
-      "published": "2027-01-01T19:49:09+00:00",
-      "metric": "8.3 mil estrelas · TypeScript",
+      "published": "2027-01-02T06:04:44+00:00",
+      "metric": "8.4 mil estrelas · TypeScript",
       "url": "https://github.com/nexu-io/opengame"
     },
     {
       "lens": "Bom saber",
       "source": "OpenAI",
-      "title": "A próxima geração de desenvolvimento de jogos",
-      "original_title": "The next generation of game development",
-      "summary": "OpenAI usou GPT-Ada para construir dois jogos em duas semanas. Adaptamos o CRITTERZ com os cineastas e construímos Bite Size Town do zero.",
-      "published": "2026-12-21T05:44:00+00:00",
+      "title": "GPT-Ada ajuda físicos a progredir em problemas de décadas",
+      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "Em duas pré-impressões, os físicos descrevem como o GPT-Ada os ajudou a modelar um universo em aceleração e a aproximar-se da simulação do Modelo Padrão em tempo real.",
+      "published": "2026-12-21T06:00:00+00:00",
       "metric": "",
-      "url": "https://openai.com/index/next-generation-game-development"
+      "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "lens": "Bom pesquisar",
@@ -138,19 +98,19 @@
       "title": "HKUDS/Game-Anything",
       "original_title": "",
       "summary": "Jogo-Qualquer coisa: Jogue. Aprenda qualquer coisa",
-      "published": "2027-01-01T18:51:33+00:00",
+      "published": "2027-01-02T05:14:04+00:00",
       "metric": "10.3 mil estrelas · JavaScript",
       "url": "https://github.com/HKUDS/Game-Anything"
     },
     {
       "lens": "Bom saber",
       "source": "OpenAI",
-      "title": "Hebbia obtém a resposta certa em 40% menos etapas com GPT-6.3",
-      "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "Com o GPT-6.3 Astra, a Hebbia ajuda as equipes de negociação a gastar menos tempo reunindo números e mais tempo avaliando o que eles significam.",
-      "published": "2026-12-21T00:00:00+00:00",
+      "title": "A próxima geração de desenvolvimento de jogos",
+      "original_title": "The next generation of game development",
+      "summary": "OpenAI usou GPT-Ada para construir dois jogos em duas semanas. Adaptamos o CRITTERZ com os cineastas e construímos Bite Size Town do zero.",
+      "published": "2026-12-21T05:44:00+00:00",
       "metric": "",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      "url": "https://openai.com/index/next-generation-game-development"
     },
     {
       "lens": "Bom pesquisar",
@@ -175,22 +135,22 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "PopostAI/popost",
+      "title": "EL4CTEO/fast-anything",
       "original_title": "",
-      "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
-      "published": "2026-12-31T05:14:07+00:00",
-      "metric": "14.4 mil estrelas · TypeScript",
-      "url": "https://github.com/PopostAI/popost"
+      "summary": "Saiba por que seu código está lento e se sua correção funcionou. Análise de desempenho para desenvolvedores e agentes de IA.",
+      "published": "2027-01-01T21:17:24+00:00",
+      "metric": "8.9 mil estrelas · Rust",
+      "url": "https://github.com/EL4CTEO/fast-anything"
     },
     {
       "lens": "Bom saber",
-      "source": "Anthropic",
-      "title": "Expandindo nossas salvaguardas na pesquisa de IA",
-      "original_title": "Expanding our safeguards on AI research",
-      "summary": "Nosso responsável de escalonamento, Sam McCandlish, explica por que a Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a…",
-      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI",
+      "title": "Hebbia obtém a resposta certa em 40% menos etapas com GPT-6.3",
+      "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "Com o GPT-6.3 Astra, a Hebbia ajuda as equipes de negociação a gastar menos tempo reunindo números e mais tempo avaliando o que eles significam.",
+      "published": "2026-12-21T00:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
       "lens": "Bom pesquisar",
@@ -215,22 +175,22 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "walidboulanouar/freefall",
+      "title": "PopostAI/popost",
       "original_title": "",
-      "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
-      "published": "2026-12-30T17:25:09+00:00",
-      "metric": "48.8 mil estrelas · Python",
-      "url": "https://github.com/walidboulanouar/freefall"
+      "summary": "Refaça vídeos virais e postagens de imagens com agentes de IA. Transforme links de mais de 10 plataformas, incluindo TikTok, Instagram e YouTube, em projetos editáveis…",
+      "published": "2026-12-31T05:14:07+00:00",
+      "metric": "14.5 mil estrelas · TypeScript",
+      "url": "https://github.com/PopostAI/popost"
     },
     {
       "lens": "Bom saber",
-      "source": "Google DeepMind",
-      "title": "Expandindo a fronteira das conversas naturais com Gemini Live 1 e Gemini Live Duplex 1",
-      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "published": "2026-12-16T20:03:38+00:00",
+      "source": "Anthropic",
+      "title": "Expandindo nossas salvaguardas na pesquisa de IA",
+      "original_title": "Expanding our safeguards on AI research",
+      "summary": "Nosso responsável de escalonamento, Sam McCandlish, explica por que a Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a…",
+      "published": "2026-12-18T00:00:00+00:00",
       "metric": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
       "lens": "Bom pesquisar",
@@ -255,22 +215,22 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "wrong-nebula/sculta",
+      "title": "walidboulanouar/freefall",
       "original_title": "",
-      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
-      "published": "2026-12-29T09:22:53+00:00",
-      "metric": "43.7 mil estrelas · Rust",
-      "url": "https://github.com/wrong-nebula/sculta"
+      "summary": "A alternativa open-source nº 1 ao OpenAI Skydive. Fale, clica. Agente de voz + tela para macOS que funciona com qualquer modelo.",
+      "published": "2026-12-30T17:25:09+00:00",
+      "metric": "49.0 mil estrelas · Python",
+      "url": "https://github.com/walidboulanouar/freefall"
     },
     {
       "lens": "Bom saber",
-      "source": "Google DeepMind",
-      "title": "Avançando na defesa cibernética de fronteira com Gemini Titanium",
-      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "published": "2026-12-16T16:00:35+00:00",
+      "source": "Anthropic",
+      "title": "Avançando o padrão de hardware do modelo com braço",
+      "original_title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "Estamos trabalhando com Arm e HHMI Janelia para expandir a gama de dispositivos físicos que os agentes de IA podem operar por meio do Model Hardware Standard.",
+      "published": "2026-12-16T00:00:00+00:00",
       "metric": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
       "lens": "Bom pesquisar",
@@ -295,22 +255,22 @@
     {
       "lens": "Projeto real",
       "source": "GitHub",
-      "title": "51bodila/all-uncensored-ai",
+      "title": "wrong-nebula/sculta",
       "original_title": "",
-      "summary": "Sua própria IA sem censura em seu computador ou telefone. Um comando verifica seu dispositivo, escolhe o modelo com melhor classificação, instala e ajusta no Ollama…",
-      "published": "2026-12-28T07:22:11+00:00",
-      "metric": "10.2 mil estrelas · Python",
-      "url": "https://github.com/51bodila/all-uncensored-ai"
+      "summary": "Um mecanismo de modelagem 3D puro Rust de 1,2 MB para agentes de IA, uma alternativa independente ao Blender sem cabeça: modelagem B-rep, CLI e servidor MCP",
+      "published": "2026-12-29T09:22:53+00:00",
+      "metric": "44.0 mil estrelas · Rust",
+      "url": "https://github.com/wrong-nebula/sculta"
     },
     {
       "lens": "Bom saber",
       "source": "Anthropic",
-      "title": "Avançando o padrão de hardware do modelo com braço",
-      "original_title": "Advancing the Model Hardware Standard with Arm",
-      "summary": "Estamos trabalhando com Arm e HHMI Janelia para expandir a gama de dispositivos físicos que os agentes de IA podem operar por meio do Model Hardware Standard.",
-      "published": "2026-12-16T00:00:00+00:00",
+      "title": "Princípios políticos para incorporar avaliadores independentes em empresas de IA de ponta",
+      "original_title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "summary": "Sete princípios para leis que incorporariam avaliadores independentes dentro de empresas fronteiriças de IA, abrangendo acesso, independência, relatórios públicos e…",
+      "published": "2026-12-15T00:00:00+00:00",
       "metric": "",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
     },
     {
       "lens": "Bom pesquisar",
@@ -321,6 +281,46 @@
       "published": "2026-12-31T00:00:00+00:00",
       "metric": "",
       "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "lens": "Oportunidade",
+      "source": "Google AI",
+      "title": "Um agente criativo mais útil no Google Flow",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "summary": "O agente do Google Flow entra na visualização experimental do AI Ultra, ajudando a transformar briefs em vídeos finalizados com várias cenas em um espaço de trabalho.",
+      "published": "2026-12-15T18:00:00+00:00",
+      "metric": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "lens": "Projeto real",
+      "source": "GitHub",
+      "title": "51bodila/all-uncensored-ai",
+      "original_title": "",
+      "summary": "Sua própria IA sem censura em seu computador ou telefone. Um comando verifica seu dispositivo, escolhe o modelo com melhor classificação, instala e ajusta no Ollama…",
+      "published": "2026-12-28T07:22:11+00:00",
+      "metric": "10.3 mil estrelas · Python",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "lens": "Bom saber",
+      "source": "Anthropic",
+      "title": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na…",
+      "original_title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "summary": "O nosso relatório detalha como Claude foi utilizado numa operação para recrutar fraudulentamente cidadãos estrangeiros para a guerra da Rússia contra a Ucrânia e como…",
+      "published": "2026-12-15T00:00:00+00:00",
+      "metric": "",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "lens": "Bom pesquisar",
+      "source": "Hugging Face",
+      "title": "LFM3 até 4,5x mais rápido em laptops e telefones com desenhistas DFlash2",
+      "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "published": "2026-12-21T18:12:39+00:00",
+      "metric": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ]
 }
